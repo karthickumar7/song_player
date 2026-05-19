@@ -1,0 +1,82 @@
+body {
+    font-family: 'Bebas Neue', cursive;
+    background-color:hsl(20, 82%, 4%);
+    color:white;
+    word-spacing:3px;
+
+}
+.container h2{
+    color:orange;
+}
+.container{
+    text-align:center;
+    background-color:hsl(314, 46%, 17%);
+    max-width:500px;
+    border-radius:15px 15px;
+    margin:auto;
+    margin-top:50px;
+    padding:50px;
+    transition:0.4s;
+
+   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+h1{
+    transition:0.3s;
+    cursor:pointer;
+}
+ h1:hover{
+    transform:scale(1.02)   
+}
+.img {
+    border-radius: 12px;
+    margin-top: 10px;
+    transition:0.4s;
+    cursor:pointer;
+    
+}
+.glow {
+    animation: glowAnim 1.5s infinite alternate;
+}
+
+#audio {
+    margin-top: 20px;
+    width: 100%; 
+    
+}
+#playBtn {
+    margin-top: 20px;
+    padding: 15px 25px;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    background-color: #ffcc00;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#playBtn:hover {
+    background-color: #ffaa00;
+    transform: scale(1.1);
+}
+.img:hover{
+    transform:scale(1.05)
+}
+#progress{
+    transition:0.4s;
+    cursor:pointer;
+}
+#progress:hover{
+    transform:scale(1.02)
+}
+@keyframes glowAnim {
+    from {
+        box-shadow: 0 0 10px #ff00cc;
+    }
+    to {
+        box-shadow: 
+            0 0 20px #ff00cc,
+            0 0 40px #ff00cc,
+            0 0 60px #ff00cc;
+    }
+
+}
